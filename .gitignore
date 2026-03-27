@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.tiff
+
+# Audio
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.aac
+
+# Video
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+
+# PDF
+*.pdf
+
+Photos/
+
+# Results
+results/
